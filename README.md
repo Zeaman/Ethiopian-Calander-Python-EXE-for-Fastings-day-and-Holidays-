@@ -9,7 +9,7 @@ A Windows program that calculates the fasting days (ጾሞች) and holidays (በ
 1. Open the downloaded file. There is nothing to install.
 2. Windows may show a "Windows protected your PC" notice because the file is not digitally signed. If you downloaded it from this page, choose **More info**, then **Run anyway**.
 
-To check your download, its SHA-256 is `d151f90a9d3df470b9f81103182d7129ea12ad8f20a680603f52757c934e651e`.
+To check your download, its SHA-256 is `1cd273bbbea67a96c8c5f60c87a3554fedd6fadbad8cd6ebdbbbb2e801798fe8`.
 
 Also available: [Android app on Google Play](https://play.google.com/store/apps/details?id=com.amanuel.bahirehasab) and [web app](https://bahire-hasab-yomtech.vercel.app).
 
